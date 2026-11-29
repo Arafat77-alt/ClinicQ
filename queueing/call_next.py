@@ -16,13 +16,7 @@ ACTIVE_MESSAGE = (
 EMPTY_MESSAGE = "Nobody is waiting right now. New patients will appear here automatically."
 
 
-def call_next_patient(doctor, now=None):
-    """Move the first waiting patient into consultation for their own doctor.
 
-    The patient is chosen by waiting_queue, so BR-08 stays in one place. BR-11
-    is checked before and after locking the entry. The one-click action goes
-    straight to In consultation and fills called_at and started_at so the
-    existing completion, skip and live-status services keep working.
 
     Args:
         doctor: The logged-in doctor's profile.
